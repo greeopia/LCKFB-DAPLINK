@@ -60,7 +60,7 @@ DAC波形输出（支持正弦波，方波，三角波，梯形波，上升斜�
 
 ## 使用GD32官方上位机进行下载
 
-下载好上面的`hex固件`，打开GD32官方的DFU下载工具。具体操作步骤参考[【立创·梁山派-天空星】入门手册](https://gitee.com/link?target=https%3A%2F%2Flceda001.feishu.cn%2Fwiki%2FZawdwg0laig3Qnk2XuxcKrQRn2g)，其中【程序下载】章节中的DFU下载有详细介绍，只不过在*下载代码测试*环节中下载的hex固件变为你上面获取到的固件。
+下载好上面的`hex固件`，打开GD32官方的DFU下载工具。具体操作步骤参考[【立创·梁山派-天空星】入门手册](https://wiki.lckfb.com/zh-hans/tkx/)，其中【程序下载】章节中的DFU下载有详细介绍，只不过在*下载代码测试*环节中下载的hex固件变为你上面获取到的固件。
 
 
 
