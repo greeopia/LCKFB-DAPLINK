@@ -56,7 +56,7 @@ DAC波形输出（支持正弦波，方波，三角波，梯形波，上升斜�
 
 ##  MDK使用外部调试器直接下载
 
-如果有外部调试器比如其他的DAPLINK（比如之前梁山派自带的下载器）或Jlink，将立创梁山派·天空星开发板焊接好下载排针。连入外部下载器，打开MDK（KEIL）工程（`1_Code`目录下的`project.uvprojx`），选好你使用的下载器。其他就和下载普通程序一样了。详情请参考**[【立创·梁山派-天空星】入门手册](https://gitee.com/link?target=https%3A%2F%2Flceda001.feishu.cn%2Fwiki%2FZawdwg0laig3Qnk2XuxcKrQRn2g)**，其中【程序下载】章节中的DAP-LINK下载有详细介绍。
+如果有外部调试器比如其他的DAPLINK（比如之前梁山派自带的下载器）或Jlink，将立创梁山派·天空星开发板焊接好下载排针。连入外部下载器，打开MDK（KEIL）工程（`1_Code`目录下的`project.uvprojx`），选好你使用的下载器。其他就和下载普通程序一样了。详情请参考 **[【立创·梁山派-天空星】入门手册](https://wiki.lckfb.com/zh-hans/tkx/)** ，其中【程序下载】章节中的DAP-LINK下载有详细介绍。
 
 ## 使用GD32官方上位机进行下载
 
